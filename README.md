@@ -1,5 +1,9 @@
 # SkyBot
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://sam-ai-suite.samjoshua.workers.dev)
+
+> 🚀 **Live Demo:** Try the interactive browser demo (ModelPulse + SkyBot) at **[sam-ai-suite.samjoshua.workers.dev](https://sam-ai-suite.samjoshua.workers.dev)** — no install required.
+
 **Open-source GrokBot × Opensky Hybrid powered by open-weight models.**
 
 SkyBot combines **Opensky's** vision-grounded desktop control, mandatory side-effect gating, Emergency STOP, and strict Privacy Lock with **GrokBot's** autonomous multi-surface brain (CLI, FastAPI REST/WebSocket API, Web Command Center, MCP tool client, scheduled routines, durable memory, background task workers, and a tamper-evident SHA-256 hash-chained audit ledger).
