@@ -1,0 +1,28 @@
+services:
+  skybot:
+    build: .
+    ports:
+      - "8420:8420"
+    environment:
+      SKYBOT_PRIVACY_LOCK: "true"
+      SKYBOT_VISION_PROVIDER: "ollama"
+      SKYBOT_VISION_MODEL: "qwen3-vl:8b"
+      SKYBOT_VISION_BASE_URL: "http://ollama:11434/v1"
+      SKYBOT_REASONING_PROVIDER: "ollama"
+      SKYBOT_REASONING_MODEL: "qwen3:32b"
+      SKYBOT_REASONING_BASE_URL: "http://ollama:11434/v1"
+      SKYBOT_DB_PATH: "/data/skybot.db"
+    volumes:
+      - skybot_data:/data
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-gpu"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+
+volumes:
+  skybot_data:
+  ollama_models:

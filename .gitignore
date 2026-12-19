@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Data & local DBs
+*.db
+*.sqlite
+*.sqlite3
+.skybot/
+
+# Node / Web
+web/node_modules/
+web/dist/
+web/.vite/
+.next/
+
+# Environment
+.env
+.env.local
+*.tsbuildinfo
